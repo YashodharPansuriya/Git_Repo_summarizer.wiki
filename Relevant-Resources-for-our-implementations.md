@@ -3,6 +3,7 @@
 https://github.com/oracle-devrel/oci-content-summary
  
 https://www.youtube.com/watch?v=gz9-QhpwYTs
+
 ![image](https://github.wdf.sap.corp/storage/user/129356/files/e0fe0db9-7714-4ad6-871d-205d1bf73f80)
 
  
